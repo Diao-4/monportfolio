@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Diao Diallo — Développeur Web & Mobile</title>
+<title>Mahamadou Diao Diallo — Développeur Web & Mobile</title>
  
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -495,6 +495,37 @@ section{padding:100px 6%;position:relative;}
     letter-spacing:.04em;
 }
  
+/* grille de compétences : traits par carte (évite les cases vides colorées) */
+.skills{background:transparent;gap:0;border-right:none;border-bottom:none;}
+.skill-card{border-right:1px solid var(--line);border-bottom:1px solid var(--line);}
+.skill-cat{border-right:1px solid var(--line);border-bottom:1px solid var(--line);}
+/* catégories de compétences */
+.skill-cat{
+    grid-column:1/-1;
+    background:var(--bg-alt);
+    font-family:var(--font-mono);
+    font-size:11px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--teal);
+    padding:10px 16px;
+}
+/* visuel des projets sans capture d'écran */
+.project-visual{
+    height:210px;
+    display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:14px;
+    background-color:var(--bg);
+    background-image:
+        linear-gradient(var(--grid-line-strong) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-line-strong) 1px, transparent 1px);
+    background-size:24px 24px;
+    border-bottom:1px solid var(--line);
+}
+.project-visual i{font-size:52px;color:var(--teal);}
+.project-visual span{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--ink-faint);text-transform:uppercase;}
+.project-head .status.dev{color:var(--teal);}
+
 /* =========================================================
    CONTACT
 ========================================================= */
@@ -632,34 +663,36 @@ footer{
     <div class="hero-grid">
  
         <div class="hero-main plate reveal">
-            <span class="eyebrow">Portfolio — Rév. 2026.07</span>
-            <h1>Diao <span class="accent">Diallo</span></h1>
+            <span class="eyebrow">Portfolio — Rév. 2026.12</span>
+            <h1>Mahamadou<br>Diao <span class="accent">Diallo</span></h1>
             <div class="hero-role">Développeur Web & Mobile</div>
             <p>
-                Je conçois et je construis des applications web et mobiles,
-                du schéma de données jusqu'à l'interface — avec Laravel,
-                Flutter et Python.
+                Développeur web et mobile, étudiant en Master 2 MIAGE à INTEC SUP,
+                formé au cloud avec le programme AWS re/Start (ODC). Je conçois des
+                applications complètes, de la base de données à l'interface, avec
+                Laravel et React Native. Mon application de gestion scolaire est en
+                production au Mali.
             </p>
  
             <div class="hero-buttons">
                 <a href="#projects" class="btn">
                     <i class="fa-solid fa-diagram-project"></i> Voir les plans
                 </a>
-                <a href="cv/cv-diao-diallo.pdf" download class="btn btn-outline">
+                <a href="cv/cv-diao-diallo.pdf" download="CV-Mahamadou-Diao-Diallo.pdf" class="btn btn-outline">
                     <i class="fa-solid fa-download"></i> Télécharger le CV
                 </a>
             </div>
  
             <div class="socials">
-                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="https://github.com/Diao-4" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
                 <a href="#"><i class="fab fa-linkedin"></i></a>
                 <a href="https://wa.me/22361616033"><i class="fab fa-whatsapp"></i></a>
             </div>
  
             <div class="title-block">
-                <div><div class="label">Nom</div><div class="value">Diallo, Diao</div></div>
+                <div><div class="label">Nom</div><div class="value">Diallo, Mahamadou Diao</div></div>
                 <div><div class="label">Rôle</div><div class="value">Dév. Web & Mobile</div></div>
-                <div><div class="label">Stack</div><div class="value">Laravel · Flutter · Python</div></div>
+                <div><div class="label">Stack</div><div class="value">Laravel · React Native · AWS</div></div>
                 <div><div class="label">Lieu</div><div class="value">Bamako, Mali</div></div>
             </div>
         </div>
@@ -667,7 +700,7 @@ footer{
         <div class="hero-visual plate reveal">
             <div class="hero-photo">
                 <span class="tag">FIG. 01 — PROFIL</span>
-                <img src="images/profile.jpg" alt="Diao Diallo">
+                <img src="images/profile.jpg" alt="Mahamadou Diao Diallo">
             </div>
  
             <div class="stack-diagram">
@@ -676,7 +709,7 @@ footer{
                     <text x="53" y="29" fill="#E8F1FF" font-family="JetBrains Mono" font-size="11" text-anchor="middle">Client</text>
  
                     <rect x="8" y="60" width="90" height="34" fill="none" stroke="#F5A623" stroke-width="1"/>
-                    <text x="53" y="81" fill="#E8F1FF" font-family="JetBrains Mono" font-size="11" text-anchor="middle">Flutter</text>
+                    <text x="53" y="81" fill="#E8F1FF" font-family="JetBrains Mono" font-size="11" text-anchor="middle">React Native</text>
  
                     <rect x="115" y="34" width="90" height="34" fill="none" stroke="#4FD1C5" stroke-width="1"/>
                     <text x="160" y="55" fill="#E8F1FF" font-family="JetBrains Mono" font-size="11" text-anchor="middle">Laravel</text>
@@ -697,16 +730,16 @@ footer{
 <!-- ================= STATS ================= -->
 <section class="stats reveal">
     <div class="stat">
-        <div class="counter" data-target="4">0</div>
-        <p>Projets livrés</p>
+        <div class="counter" data-target="11">0</div>
+        <p>Projets réalisés</p>
     </div>
     <div class="stat">
-        <div class="counter" data-target="6">0</div>
+        <div class="counter" data-target="26">0</div>
         <p>Technologies</p>
     </div>
     <div class="stat">
-        <div class="counter" data-target="2026">0</div>
-        <p>Master MIAGE</p>
+        <div class="counter" data-target="2027">0</div>
+        <p>Master 2 MIAGE</p>
     </div>
 </section>
  
@@ -720,23 +753,31 @@ footer{
     <div class="timeline reveal">
         <div class="timeline-item">
             <h3>2020 — 2021</h3>
-            <p>Baccalauréat Série TSE — Lycée Marie Saint-Clair</p>
+            <p>Baccalauréat série TSE — Lycée Marie Saint-Clair</p>
         </div>
         <div class="timeline-item">
-            <h3>L1</h3>
-            <p>Université Technolab ISTA — Introduction à l'informatique et programmation</p>
+            <h3>2022 — 2023</h3>
+            <p>L1 Introduction à l'informatique et programmation — Université Technolab ISTA</p>
         </div>
         <div class="timeline-item">
-            <h3>L2</h3>
-            <p>Université EUTG — Développement logiciel et systèmes</p>
+            <h3>2023 — 2024</h3>
+            <p>L2 Développement logiciel et systèmes — Université EUTG</p>
         </div>
         <div class="timeline-item">
             <h3>2024 — 2025</h3>
-            <p>Licence en Programmation et Développement Informatique — Intec Sup</p>
+            <p>Licence en Programmation et Développement Informatique — INTEC SUP</p>
         </div>
         <div class="timeline-item">
             <h3>2025 — 2026</h3>
-            <p>Master MIAGE — Systèmes d'information et gestion des entreprises</p>
+            <p>Master 1 MIAGE — INTEC SUP</p>
+        </div>
+        <div class="timeline-item">
+            <h3>2026</h3>
+            <p>Formation cloud AWS re/Start — ODC</p>
+        </div>
+        <div class="timeline-item">
+            <h3>2026 — 2027</h3>
+            <p>Master 2 MIAGE — INTEC SUP (en cours)</p>
         </div>
     </div>
 </section>
@@ -749,16 +790,39 @@ footer{
     </div>
  
     <div class="skills reveal">
-        <div class="skill-card"><span class="sym">SYM-01</span><i class="fa-brands fa-html5"></i><h3>HTML5</h3></div>
-        <div class="skill-card"><span class="sym">SYM-02</span><i class="fa-brands fa-css3-alt"></i><h3>CSS3</h3></div>
+        <div class="skill-cat">Langages</div>
+        <div class="skill-card"><span class="sym">SYM-01</span><i class="fa-brands fa-php"></i><h3>PHP</h3></div>
+        <div class="skill-card"><span class="sym">SYM-02</span><i class="fa-brands fa-python"></i><h3>Python</h3></div>
         <div class="skill-card"><span class="sym">SYM-03</span><i class="fa-brands fa-js"></i><h3>JavaScript</h3></div>
-        <div class="skill-card"><span class="sym">SYM-04</span><i class="fa-brands fa-php"></i><h3>PHP</h3></div>
-        <div class="skill-card"><span class="sym">SYM-05</span><i class="fa-brands fa-laravel"></i><h3>Laravel</h3></div>
-        <div class="skill-card"><span class="sym">SYM-06</span><i class="fa-brands fa-flutter"></i><h3>Flutter</h3></div>
-        <div class="skill-card"><span class="sym">SYM-07</span><i class="fa-brands fa-python"></i><h3>Python</h3></div>
-        <div class="skill-card"><span class="sym">SYM-08</span><i class="fa-solid fa-database"></i><h3>MySQL</h3></div>
-        <div class="skill-card"><span class="sym">SYM-09</span><i class="fa-brands fa-git-alt"></i><h3>Git</h3></div>
-        <div class="skill-card"><span class="sym">SYM-10</span><i class="fa-brands fa-github"></i><h3>GitHub</h3></div>
+        <div class="skill-card"><span class="sym">SYM-04</span><i class="fa-brands fa-html5"></i><h3>HTML5</h3></div>
+        <div class="skill-card"><span class="sym">SYM-05</span><i class="fa-brands fa-css3-alt"></i><h3>CSS3</h3></div>
+        <div class="skill-cat">Web et serveur</div>
+        <div class="skill-card"><span class="sym">SYM-06</span><i class="fa-brands fa-laravel"></i><h3>Laravel</h3></div>
+        <div class="skill-card"><span class="sym">SYM-07</span><i class="fa-solid fa-plug"></i><h3>API REST</h3></div>
+        <div class="skill-card"><span class="sym">SYM-08</span><i class="fa-solid fa-shield-halved"></i><h3>Laravel Sanctum</h3></div>
+        <div class="skill-cat">Mobile et bureau</div>
+        <div class="skill-card"><span class="sym">SYM-09</span><i class="fa-brands fa-react"></i><h3>React Native</h3></div>
+        <div class="skill-card"><span class="sym">SYM-10</span><i class="fa-solid fa-mobile-screen"></i><h3>Expo</h3></div>
+        <div class="skill-card"><span class="sym">SYM-11</span><i class="fa-brands fa-flutter"></i><h3>Flutter</h3></div>
+        <div class="skill-card"><span class="sym">SYM-12</span><i class="fa-solid fa-desktop"></i><h3>Electron</h3></div>
+        <div class="skill-cat">Bases de données</div>
+        <div class="skill-card"><span class="sym">SYM-13</span><i class="fa-solid fa-database"></i><h3>MySQL</h3></div>
+        <div class="skill-card"><span class="sym">SYM-14</span><i class="fa-solid fa-database"></i><h3>MariaDB</h3></div>
+        <div class="skill-cat">Cloud AWS</div>
+        <div class="skill-card"><span class="sym">SYM-15</span><i class="fa-brands fa-aws"></i><h3>EC2</h3></div>
+        <div class="skill-card"><span class="sym">SYM-16</span><i class="fa-solid fa-box-archive"></i><h3>S3</h3></div>
+        <div class="skill-card"><span class="sym">SYM-17</span><i class="fa-solid fa-brain"></i><h3>Bedrock</h3></div>
+        <div class="skill-card"><span class="sym">SYM-18</span><i class="fa-solid fa-server"></i><h3>Lightsail</h3></div>
+        <div class="skill-cat">Mise en ligne</div>
+        <div class="skill-card"><span class="sym">SYM-19</span><i class="fa-brands fa-linux"></i><h3>Linux (Debian)</h3></div>
+        <div class="skill-card"><span class="sym">SYM-20</span><i class="fa-solid fa-feather"></i><h3>Apache</h3></div>
+        <div class="skill-card"><span class="sym">SYM-21</span><i class="fa-solid fa-caret-up"></i><h3>Vercel</h3></div>
+        <div class="skill-card"><span class="sym">SYM-22</span><i class="fa-brands fa-docker"></i><h3>Docker</h3></div>
+        <div class="skill-card"><span class="sym">SYM-23</span><i class="fa-solid fa-dharmachakra"></i><h3>Kubernetes</h3></div>
+        <div class="skill-cat">Outils</div>
+        <div class="skill-card"><span class="sym">SYM-24</span><i class="fa-brands fa-git-alt"></i><h3>Git</h3></div>
+        <div class="skill-card"><span class="sym">SYM-25</span><i class="fa-brands fa-github"></i><h3>GitHub</h3></div>
+        <div class="skill-card"><span class="sym">SYM-26</span><i class="fa-solid fa-fire"></i><h3>Firebase</h3></div>
     </div>
 </section>
  
@@ -770,55 +834,139 @@ footer{
     </div>
  
     <div class="projects reveal">
- 
+
         <div class="project-card">
-            <div class="project-head"><span>PLATE 01</span><span class="status">● LIVRÉ</span></div>
-            <img src="images/aguida.jpg" alt="Gestion scolaire Aguida Yattara">
+            <div class="project-head"><span>PLATE 01</span><span class="status">● EN PRODUCTION</span></div>
+            <img src="images/aguida.jpg" alt="École Aguida">
             <div class="project-content">
-                <h3>Gestion scolaire Aguida Yattara</h3>
-                <p>Application complète de gestion scolaire : élèves, notes, bulletins, paiements et enseignants.</p>
+                <h3>École Aguida</h3>
+                <p>Gestion scolaire web et mobile : élèves, notes, bulletins, paiements et enseignants, avec des accès différents selon le rôle.</p>
                 <div class="tag-row">
-                    <span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">Éducation</span>
+                    <span class="tag">Laravel</span><span class="tag">React Native</span><span class="tag">MySQL</span>
                 </div>
             </div>
         </div>
- 
+
         <div class="project-card">
-            <div class="project-head"><span>PLATE 02</span><span class="status">● LIVRÉ</span></div>
+            <div class="project-head"><span>PLATE 02</span><span class="status">● EN LIGNE</span></div>
+            <div class="project-visual"><i class="fa-solid fa-school"></i><span>Gestion scolaire</span></div>
+            <div class="project-content">
+                <h3>Kalan · Kalan Mali</h3>
+                <p>Application de gestion scolaire pour plusieurs établissements, sur ordinateur (Windows), mobile (Android) et web, avec mode hors ligne. Version web mise en ligne sur AWS Lightsail.</p>
+                <div class="tag-row">
+                    <span class="tag">Laravel</span><span class="tag">Electron</span><span class="tag">AWS Lightsail</span><span class="tag">Debian</span><span class="tag">Apache</span><span class="tag">MariaDB</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-head"><span>PLATE 03</span><span class="status">● VERSION 0.1</span></div>
+            <div class="project-visual"><i class="fa-solid fa-boxes-stacked"></i><span>Stock et commerce</span></div>
+            <div class="project-content">
+                <h3>STOCKORA</h3>
+                <p>Gestion de stock et gestion commerciale pour PME (magasins et boutiques) : scan, arrivages, transferts, ventes, caisse, inventaire et bilan. Web, Android et Windows, utilisable sans connexion.</p>
+                <div class="tag-row">
+                    <span class="tag">Laravel</span><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">Electron</span><span class="tag">SQLite</span><span class="tag">Docker</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-head"><span>PLATE 04</span><span class="status dev">● EN DÉVELOPPEMENT</span></div>
+            <div class="project-visual"><i class="fa-solid fa-staff-snake"></i><span>Plateforme santé</span></div>
+            <div class="project-content">
+                <h3>DADI ASSISTANCE</h3>
+                <p>Plateforme santé reliant clients, professionnels, pharmacies, livreurs et cliniques partenaires, avec une application mobile à plusieurs espaces selon le rôle.</p>
+                <div class="tag-row">
+                    <span class="tag">Laravel</span><span class="tag">React Native</span><span class="tag">Expo</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-head"><span>PLATE 05</span><span class="status dev">● EN CONCEPTION</span></div>
+            <div class="project-visual"><i class="fa-solid fa-hospital"></i><span>Gestion de clinique</span></div>
+            <div class="project-content">
+                <h3>Clinique Aguida</h3>
+                <p>Logiciel de gestion de clinique pour le Mali : patients, rendez-vous, dossier médical, laboratoire, pharmacie, facturation, assurances et application mobile.</p>
+                <div class="tag-row">
+                    <span class="tag">Web</span><span class="tag">Mobile</span><span class="tag">Cahier des charges</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-head"><span>PLATE 06</span><span class="status">● WEB + MOBILE</span></div>
+            <div class="project-visual"><i class="fa-solid fa-user-shield"></i><span>Gardiennage</span></div>
+            <div class="project-content">
+                <h3>Gardiennage</h3>
+                <p>Gestion d'une société de gardiennage : agents, sites, plannings, pointage par QR code et GPS même sans réseau, contrats, facturation et paie.</p>
+                <div class="tag-row">
+                    <span class="tag">Laravel</span><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">PWA</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-head"><span>PLATE 07</span><span class="status">● WEB + MOBILE</span></div>
+            <div class="project-visual"><i class="fa-solid fa-ticket"></i><span>Billetterie</span></div>
+            <div class="project-content">
+                <h3>D.music</h3>
+                <p>Billetterie d'événements : événements, types de billets, commandes et paiements.</p>
+                <div class="tag-row">
+                    <span class="tag">Laravel</span><span class="tag">React Native</span><span class="tag">Expo</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-head"><span>PLATE 08</span><span class="status">● INSTALLATION LOCALE</span></div>
+            <div class="project-visual"><i class="fa-solid fa-utensils"></i><span>Restaurant</span></div>
+            <div class="project-content">
+                <h3>Gestion de restaurant</h3>
+                <p>Application installée sur le réseau du restaurant : menu, tables, commandes et écran cuisine, avec des rôles propriétaire, gérant et cuisine.</p>
+                <div class="tag-row">
+                    <span class="tag">Laravel</span><span class="tag">PHP</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-head"><span>PLATE 09</span><span class="status">● LIVRÉ</span></div>
             <img src="images/fasolinge.png" alt="Fasolinge">
             <div class="project-content">
                 <h3>Fasolinge</h3>
-                <p>Application de gestion de pressing à Bamako : clients, commandes, suivi des vêtements et paiements.</p>
+                <p>Gestion d'un pressing à Bamako : clients, commandes et paiements.</p>
                 <div class="tag-row">
-                    <span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">Service</span>
+                    <span class="tag">Laravel</span><span class="tag">MySQL</span>
                 </div>
             </div>
         </div>
- 
+
         <div class="project-card">
-            <div class="project-head"><span>PLATE 03</span><span class="status">● LIVRÉ</span></div>
+            <div class="project-head"><span>PLATE 10</span><span class="status">● LIVRÉ</span></div>
             <img src="images/diagokun.png" alt="Diagokun">
             <div class="project-content">
                 <h3>Diagokun</h3>
-                <p>Application de gestion de stock : produits, entrées/sorties, fournisseurs et inventaire.</p>
+                <p>Gestion de stock : produits, entrées et sorties, fournisseurs.</p>
                 <div class="tag-row">
-                    <span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">Stock</span>
+                    <span class="tag">Laravel</span><span class="tag">MySQL</span>
                 </div>
             </div>
         </div>
- 
+
         <div class="project-card">
-            <div class="project-head"><span>PLATE 04</span><span class="status">● LIVRÉ</span></div>
-            <img src="images/sougouni.jpg" alt="Sougouni">
+            <div class="project-head"><span>PLATE 11</span><span class="status">● LIVRÉ</span></div>
+            <div class="project-visual"><i class="fa-solid fa-store"></i><span>Boutiques en ligne</span></div>
             <div class="project-content">
                 <h3>Sougouni</h3>
-                <p>Plateforme e-commerce permettant aux commerçants de créer leur boutique en ligne en 5 minutes.</p>
+                <p>Plateforme permettant aux commerçants de créer leur boutique en ligne.</p>
                 <div class="tag-row">
-                    <span class="tag">Laravel</span><span class="tag">E-commerce</span><span class="tag">SaaS</span>
+                    <span class="tag">Laravel</span><span class="tag">E-commerce</span>
                 </div>
             </div>
         </div>
- 
+
     </div>
 </section>
  
@@ -835,21 +983,21 @@ footer{
             <p>Un projet, une idée, une opportunité ? Écrivez-moi et je réponds rapidement.</p>
             <div class="info-row"><i class="fa-solid fa-location-dot"></i> Bamako, Mali</div>
             <div class="info-row"><i class="fa-brands fa-whatsapp"></i> +223 61 61 60 33</div>
-            <div class="info-row"><i class="fa-solid fa-envelope"></i> contact@diaodiallo.dev</div>
+            <div class="info-row"><i class="fa-solid fa-envelope"></i> <a href="mailto:ddiao7414@gmail.com">ddiao7414@gmail.com</a></div>
         </div>
  
-        <form class="contact-form">
+        <form class="contact-form" action="mailto:ddiao7414@gmail.com" method="post" enctype="text/plain">
             <div>
                 <div class="field-label">Nom</div>
-                <input type="text" placeholder="Votre nom">
+                <input type="text" name="Nom" placeholder="Votre nom" required>
             </div>
             <div>
                 <div class="field-label">Email</div>
-                <input type="email" placeholder="votre@email.com">
+                <input type="email" name="Email" placeholder="votre@email.com" required>
             </div>
             <div>
                 <div class="field-label">Message</div>
-                <textarea placeholder="Décrivez votre projet..."></textarea>
+                <textarea name="Message" placeholder="Décrivez votre projet..." required></textarea>
             </div>
             <button type="submit" class="btn">
                 <i class="fa-solid fa-paper-plane"></i> Transmettre
@@ -859,8 +1007,8 @@ footer{
 </section>
  
 <footer>
-    <span>© 2026 Diao Diallo</span>
-    <span>Feuille 1/1 — Rév. 2026.07 — Bamako, Mali</span>
+    <span>© 2026 Mahamadou Diao Diallo</span>
+    <span>Feuille 1/1 — Rév. 2026.12 — Bamako, Mali</span>
 </footer>
  
 <script>
